@@ -1,0 +1,18 @@
+# 환경 변수
+.env
+.env.local
+.env.*.local
+
+# 의존성·빌드
+node_modules/
+.next/
+out/
+dist/
+
+# 로그·OS
+*.log
+.DS_Store
+
+# AWS·자격 증명
+*.pem
+*.csv
